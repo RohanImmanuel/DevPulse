@@ -1,0 +1,29 @@
+{
+  "name": "devpulse",
+  "version": "1.0.0",
+  "description": "Developer activity analytics API — built to showcase MongoDB time-series, vector search, change streams, and aggregation pipelines.",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "setup": "ts-node scripts/setup.ts",
+    "ingest-event": "ts-node scripts/ingest-event.ts",
+    "lint": "eslint src scripts --ext .ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongodb": "^6.7.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
